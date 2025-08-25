@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мандрівки – Головна</title>
+</head>
+<body>
+    <header>
+        <h1>Мандрівки</h1>
+        <nav>
+            <a href="index.html">Головна</a> |
+            <a href="country1.html">Італія</a> |
+            <a href="country2.html">Японія</a>
+        </nav>
+    </header>
+
+    <main>
+        <figure>
+            <img src="images/travel.jpg" alt="Подорожі світом" width="500">
+            <figcaption>Подорожі відкривають нові горизонти</figcaption>
+        </figure>
+
+        <h2>Мої улюблені країни</h2>
+        <ul>
+            <li>Італія</li>
+            <li>Японія</li>
+            <li>Іспанія</li>
+            <li>Канада</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Мандрівки</p>
+    </footer>
+</body>
+</html>

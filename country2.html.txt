@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мандрівки – Японія</title>
+</head>
+<body>
+    <header>
+        <h1>Японія</h1>
+        <nav>
+            <a href="index.html">Головна</a> |
+            <a href="country1.html">Італія</a> |
+            <a href="country2.html">Японія</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Країна сонця, що сходить</h2>
+        <p>Японія – острівна держава в Азії, відома своєю технологічною інноваційністю та традиційною культурою.</p>
+
+        <h3>Культура та традиції</h3>
+        <p>Японія славиться чайною церемонією, сакурою та мистецтвом орігамі.</p>
+
+        <figure>
+            <img src="images/japan.jpg" alt="Японія" width="500">
+            <figcaption>Гора Фудзі – символ Японії</figcaption>
+        </figure>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Мандрівки</p>
+    </footer>
+</body>
+</html>
